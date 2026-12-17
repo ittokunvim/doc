@@ -232,5 +232,14 @@
     "published": false,
     "createdAt": "2026-12-17",
     "updatedAt": "2026-12-17"
+  },
+    {
+    "slug": "fitee-system-plan",
+    "title": "基本情報技術者試験 | システム企画",
+    "description": "ここには基本情報技術者試験のシステム企画について書かれています",
+    "path": "tech/fitee/17-system-plan/index.md",
+    "published": false,
+    "createdAt": "2026-12-17",
+    "updatedAt": "2026-12-17"
   }
 ]
