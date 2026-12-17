@@ -208,11 +208,11 @@
   },
   {
     "slug": "fitee",
-    "title": "基本情報技術者試験の勉強メモ",
+    "title": "基本情報技術者試験 | 初めに",
     "description": "ここには基本情報技術者試験の合格するために、勉強したことをメモしています",
-    "path": "tech/fitte/index.md",
+    "path": "tech/fitee/index.md",
     "published": false,
     "createdAt": "2026-11-23",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-17"
   }
 ]
