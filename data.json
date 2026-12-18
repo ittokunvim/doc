@@ -243,6 +243,15 @@
     "updatedAt": "2026-12-18"
   },
   {
+    "slug": "fitee-computer-components",
+    "title": "基本情報技術者試験 | コンピュータの構成要素",
+    "description": "ここには基本情報技術者試験のコンピュータの構成要素について書かれています",
+    "path": "tech/fitee/04-computer-components/index.md",
+    "published": false,
+    "createdAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
     "slug": "fitee-system-plan",
     "title": "基本情報技術者試験 | システム企画",
     "description": "ここには基本情報技術者試験のシステム企画について書かれています",
