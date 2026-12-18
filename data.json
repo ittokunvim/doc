@@ -219,7 +219,7 @@
     "slug": "fitee-basic1",
     "title": "基本情報技術者試験 | 基礎理論1",
     "description": "ここには基本情報技術者試験の基礎理論について書かれています",
-    "path": "tech/fitee-basic1/index.md",
+    "path": "tech/fitee/01-basic1/index.md",
     "published": false,
     "createdAt": "2026-12-17",
     "updatedAt": "2026-12-17"
@@ -228,10 +228,19 @@
     "slug": "fitee-basic2",
     "title": "基本情報技術者試験 | 基礎理論2",
     "description": "ここには基本情報技術者試験の基礎理論について書かれています",
-    "path": "tech/fitee/2-basic2/index.md",
+    "path": "tech/fitee/02-basic2/index.md",
     "published": false,
     "createdAt": "2026-12-17",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "slug": "fitee-algorithms-and-programming",
+    "title": "基本情報技術者試験 | アルゴリズムとプログラミング",
+    "description": "ここには基本情報技術者試験のアルゴリズムとプログラミングについて書かれています",
+    "path": "tech/fitee/03-algorithms-and-programming/index.md",
+    "published": false,
+    "createdAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
   },
   {
     "slug": "fitee-system-plan",
@@ -245,7 +254,7 @@
   {
     "slug": "fitee-business-strategy-management",
     "title": "基本情報技術者試験 | 企業戦略マネジメント",
-    "description": "ここには基本情報技術者試験のシステム企画について書かれています",
+    "description": "ここには基本情報技術者試験の企業戦略マネジメントについて書かれています",
     "path": "tech/fitee/18-business-strategy-management/index.md",
     "published": false,
     "createdAt": "2026-12-18",
