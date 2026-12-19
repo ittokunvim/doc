@@ -268,5 +268,14 @@
     "published": false,
     "createdAt": "2026-12-18",
     "updatedAt": "2026-12-18"
+  },
+  {
+    "slug": "fitee-business-industry",
+    "title": "基本情報技術者試験 | ビジネスインダストリ",
+    "description": "ここには基本情報技術者試験のビジネスインダストリについて書かれています",
+    "path": "tech/fitee/19-business-industry/index.md",
+    "published": false,
+    "createdAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   }
 ]
