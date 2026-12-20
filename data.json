@@ -277,5 +277,14 @@
     "published": false,
     "createdAt": "2026-12-20",
     "updatedAt": "2026-12-20"
+  },
+  {
+    "slug": "fitee-subject-b",
+    "title": "基本情報技術者試験 | 科目B",
+    "description": "ここには基本情報技術者試験の科目Bについて書かれています",
+    "path": "tech/fitee/22-subject-b/index.md",
+    "published": false,
+    "createdAt": "2026-12-20",
+    "updatedAt": "2026-12-20"
   }
 ]
