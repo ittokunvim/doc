@@ -279,6 +279,15 @@
     "updatedAt": "2026-12-20"
   },
   {
+    "slug": "fitee-business-activities",
+    "title": "基本情報技術者試験 | 企業活動",
+    "description": "ここには基本情報技術者試験の企業活動について書かれています",
+    "path": "tech/fitee/20-business-activities/index.md",
+    "published": false,
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
     "slug": "fitee-subject-b",
     "title": "基本情報技術者試験 | 科目B",
     "description": "ここには基本情報技術者試験の科目Bについて書かれています",
